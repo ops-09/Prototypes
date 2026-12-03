@@ -65,6 +65,10 @@ export const BYB_STEPS: readonly BeforeYouBeginStep[] = [
     title: 'Step 8: Review and certify',
     description: 'Review the application and generate the PDF.',
   },
+  {
+    title: 'Step 9: Submit',
+    description: 'Upload the signed PDF, authorize, and submit.',
+  },
 ];
 
 export const BYB_DOCUMENTS_HEADING = 'Submission checklist';

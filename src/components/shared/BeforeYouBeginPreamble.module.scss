@@ -10,6 +10,10 @@
   text-wrap: pretty;
 }
 
+.formName {
+  font-weight: var(--ontario-font-weights-bold, 700);
+}
+
 .preamble {
   margin-bottom: var(--ontario-spacing-6, 2rem);
 }

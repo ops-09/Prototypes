@@ -55,7 +55,11 @@ export const BYB_STEPS: readonly BeforeYouBeginStep[] = [
   },
   {
     title: 'Step 5: Review and certify',
-    description: 'Review the filing and complete the acknowledgement.',
+    description: 'Review the filing and generate the PDF.',
+  },
+  {
+    title: 'Step 6: Submit',
+    description: 'Upload the signed PDF, authorize, and submit.',
   },
 ];
 
